@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": "p-mars",
+      "title": "Mars Logistics",
+      "description": "Autonomous cargo route planning for interplanetary missions. Demo UI + path visualizer.",
+      "tech": ["HTML","JS","Canvas"],
+      "gallery": [],
+      "link": "https://github.com/your/repo-mars",
+      "image": "",
+      "year": "2027"
+    },
+    {
+      "id": "p-hyper",
+      "title": "HyperLoop Prototype",
+      "description": "High-speed transit simulation with performance dashboard and responsive UI.",
+      "tech": ["CSS","JS","SVG"],
+      "gallery": [],
+      "link": "https://github.com/your/repo-hyper",
+      "image": "",
+      "year": "2026"
+    },
+    {
+      "id": "p-drone",
+      "title": "AI Drone Swarm",
+      "description": "Swarm pathfinding demo — WebGL visualization + control UI.",
+      "tech": ["WebGL","JS","AI"],
+      "gallery": [],
+      "link": "https://github.com/your/repo-drone",
+      "image": "",
+      "year": "2028"
+    },
+    {
+      "id": "p-station",
+      "title": "Orbital Station UI",
+      "description": "Interactive control panel for orbital station modules.",
+      "tech": ["HTML","CSS","JS"],
+      "gallery": [],
+      "link": "https://github.com/your/repo-station",
+      "image": "",
+      "year": "2025"
+    }
+  ]
+}

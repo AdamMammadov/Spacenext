@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>SpaceNext — Azerbaijan Future Hub</title>
+  <meta name="description" content="SpaceNext — Azərbaycanın gələcəyi: kosmos, startuplar və innovasiya platforması. Final layihə (HTML/CSS/JS/JSON).">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-dark">
+  <!-- NAV -->
+  <header class="main-header" role="banner">
+    <div class="brand">
+      <button id="menuToggle" class="icon-btn" aria-label="Menyu aç">☰</button>
+      <a href="#home" class="logo-link" aria-label="SpaceNext Home">
+        <svg class="logo" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" x2="1">
+              <stop offset="0" stop-color="#29b6f6"/><stop offset="1" stop-color="#7c4dff"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#lg)"/>
+          <path d="M18 44c8-14 28-20 38-28C40 18 26 26 18 44z" fill="#0b0b0b" opacity="0.15"/>
+          <text x="32" y="38" text-anchor="middle" fill="#fff" font-size="18" font-family="monospace">SN</text>
+        </svg>
+      </a>
+      <span class="brand-text">SpaceNext</span>
+    </div>
+
+    <nav class="top-nav" role="navigation" aria-label="Əsas naviqasiya">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#missions" class="nav-link">Missions</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#timeline" class="nav-link">Timeline</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <button id="themeToggle" class="icon-btn" aria-label="Tema dəyişdir">🌓</button>
+    </nav>
+  </header>
+
+  <!-- DOT NAV (page-like) -->
+  <nav id="dotNav" class="dot-nav" aria-hidden="false"></nav>
+
+  <!-- STARS BACKGROUND -->
+  <div id="stars" class="stars" aria-hidden="true">
+    <div class="starfield"></div>
+    <div class="starfield layer2"></div>
+    <div class="nebula"></div>
+  </div>
+
+  <!-- MAIN SCROLL CONTAINER: each .section is fullscreen -->
+  <main id="main" class="main" role="main">
+    <!-- HOME / HERO -->
+    <section id="home" class="section hero" data-title="Home" tabindex="-1" aria-labelledby="heroTitle">
+      <div class="section-inner container">
+        <div class="hero-left">
+          <h1 id="heroTitle" class="hero-title">SpaceNext — Azərbaycanın <span class="accent">Gələcək Kosmosu</span></h1>
+          <p class="hero-sub">Startup incubator, research labs və mobil-first prototiplər — futuristik dizayn, real funksionallıq.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary">Layihələrə bax</a>
+            <button id="scrollToMissions" class="btn ghost">Missions</button>
+          </div>
+
+          <ul class="hero-stats" aria-hidden="true">
+            <li><strong class="counter" data-target="128">0</strong><span>Gənc Innovator</span></li>
+            <li><strong class="counter" data-target="42">0</strong><span>Startuplar</span></li>
+            <li><strong class="counter" data-target="10">0</strong><span>Tədbirlər</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-right" aria-hidden="false">
+          <div class="device-panel">
+            <!-- Rocket / device mockup small interactive -->
+            <div class="rocket-wrap" id="rocketWrap" role="img" aria-label="Rocket visual">
+              <svg class="rocket" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#ffb86b"/><stop offset="1" stop-color="#ff5ca3"/></linearGradient>
+                </defs>
+                <g transform="translate(100,100) scale(0.9)">
+                  <ellipse cx="0" cy="60" rx="26" ry="12" fill="#111" opacity="0.08"/>
+                  <path d="M-18,-20 C-30,0 -14,44 0,44 C14,44 30,0 18,-20 C10,-10 -10,-10 -18,-20 Z" fill="url(#g1)"/>
+                  <circle cx="-6" cy="-2" r="6" fill="#fff" opacity="0.9"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="device-screens">
+              <div class="screen-card">
+                <svg viewBox="0 0 100 60" class="screen-svg"><rect width="100" height="60" rx="6" fill="#071024"/></svg>
+                <div class="screen-preview">
+                  <!-- small dynamic previews from projects (will be populated) -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSIONS -->
+    <section id="missions" class="section missions" data-title="Missions" tabindex="-1">
+      <div class="container section-inner">
+        <h2 class="section-title">Missions — Məqsədlərimiz</h2>
+        <p class="section-sub">Futuristik layihələrin inkubasiyası, təhsil proqramları və real prototiplər.</p>
+
+        <div class="missions-grid">
+          <article class="mission-card">
+            <h3>Space Research</h3>
+            <p>Azərbaycanlı tədqiqatçılar üçün kosmik texnologiyalar laboratoriyası.</p>
+          </article>
+          <article class="mission-card">
+            <h3>AI Labs</h3>
+            <p>Ən yeni süni intellekt prototipləri və praktiki layihələr.</p>
+          </article>
+          <article class="mission-card">
+            <h3>Launch Programs</h3>
+            <p>Startaplara mentorluq, demo günlər və investor tanışlıqları.</p>
+          </article>
+        </div>
+
+        <div class="mission-cta">
+          <a href="#timeline" class="btn primary">Roadmap-ə bax</a>
+          <a href="#projects" class="btn ghost">Layihələr</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (JSON) -->
+    <section id="projects" class="section projects" data-title="Projects" tabindex="-1" aria-labelledby="projectsTitle">
+      <div class="container section-inner">
+        <h2 id="projectsTitle" class="section-title">Layihələr</h2>
+        <p class="section-sub">JSON-dan dinamik yüklənən layihə kolleksiyası — kliklədikcə genişlənir və modalda tam görünüş.</p>
+
+        <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+        <div class="projects-actions">
+          <button id="loadMore" class="btn primary">Daha çox göstər</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE (scroll-driven animations) -->
+    <section id="timeline" class="section timeline" data-title="Timeline" tabindex="-1">
+      <div class="container section-inner">
+        <h2 class="section-title">Tech Timeline</h2>
+        <p class="section-sub">2025 → 2035 — gələcəkdə hansı mərhələlər olacaq?</p>
+
+        <div class="timeline-wrap">
+          <div class="timeline-line" aria-hidden="true"></div>
+          <div class="timeline-items">
+            <div class="tl-item" data-year="2025">
+              <h4>2025</h4><p>Local incubator və hackathon seriyası.</p>
+            </div>
+            <div class="tl-item" data-year="2027">
+              <h4>2027</h4><p>AI Labs & research partnershiplar.</p>
+            </div>
+            <div class="tl-item" data-year="2030">
+              <h4>2030</h4><p>Regional launchpads və prototype flights.</p>
+            </div>
+            <div class="tl-item" data-year="2035">
+              <h4>2035</h4><p>International collaborations və space missions.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+<section id="about" class="section about" data-title="About" tabindex="-1">
+  <div class="container section-inner about-grid">
+    <div class="about-text">
+      <h2 class="section-title">Haqqında</h2>
+      <p class="section-sub">
+        <strong>SpaceNext</strong> — gələcək texnologiyalar və innovasiya mövzusunda yaradılmış təqdimat platformasıdır. 
+        Saytın əsas məqsədi müasir veb texnologiyalarının imkanlarını nümayiş etdirmək, 
+        həmçinin Azərbaycan gənclərinin yaradıcılıq gücünü vurğulamaqdır.
+      </p>
+      <p>
+        Burada layihələr, ideyalar və texnoloji vizyon sadə, anlaşılan və vizual baxımdan cəlbedici formada təqdim olunur. 
+        Hər bir bölmə istifadəçi rahatlığı üçün düşünülüb, dizayn isə həm masaüstü, həm də mobil cihazlarda eyni dərəcədə 
+        mükəmməl işləyir.
+      </p>
+      <ul class="features-list">
+        <li>İnnovasiya və gələcək vizyonuna həsr olunmuş unikal dizayn</li>
+        <li>Dinamik məzmun — JSON üzərindən yüklənən layihələr</li>
+        <li>Sadə naviqasiya və interaktiv animasiyalar</li>
+        <li>Adaptiv və sürətli — hər ekranda yüksək performans</li>
+      </ul>
+    </div>
+  </div>
+</section>
+        
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact" data-title="Contact" tabindex="-1">
+      <div class="container section-inner contact-grid">
+        <div>
+          <h2 class="section-title">Əlaqə</h2>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>Adınız<input name="name" required minlength="2" /></label>
+            <label>Email<input name="email" type="email" required /></label>
+            <label>Mesaj<textarea name="message" required minlength="10"></textarea></label>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Göndər</button>
+              <button type="reset" class="btn ghost">Təmizlə</button>
+            </div>
+            <p id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="contact-aside card">
+          <h4>Tez Əlaqə</h4>
+          <p>Email: <a href="mammadovadem842@gmail.com">mammadovadem842@gmail.com</a></p>
+          <p>Telefon: +994 70 633 14 41</p>
+          <p>Bakı, Azərbaycan</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> SpaceNext — All Right Reserved.</div>
+      <div class="socials"><a href="https://github.com/AdamMammadov" aria-label="GitHub">GitHub</a> <a href="https://www.linkedin.com/in/adam-mammadov-3389722b9/" aria-label="LinkedIn">LinkedIn</a>
+    
+    </div>
+  </footer>
+
+  
+
+  <!-- INLINE SVG FILTERS / HELPERS -->
+  <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </svg>
+
+</body>
+</html>
